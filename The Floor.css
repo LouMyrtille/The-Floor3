@@ -94,14 +94,25 @@ li {
         display: flex;
         justify-content: center;
         align-items: center;
+        height: 40px;
     }
 
     .button-hamburger {
         display: flex;
-        margin: auto;
+        justify-content: center;
+        align-items: center;
         background: transparent;
         border: none;
         cursor: pointer;
+        width: 24px;
+        height: 24px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .button-hamburger img {
+        width: 16px;
+        height: 16px;
     }
 
     .nav-list {
@@ -115,7 +126,7 @@ li {
         gap: 25px;
 
         position: absolute;
-        top: 70px;
+        top: 40px;
         right: 0;
 
         width: 100%;
@@ -230,8 +241,8 @@ a:hover {
 }
 
 .articles img {
-    height: 20rem;
-    width: 20rem;
+    height: 28rem;
+    width: 28rem;
 }
 
 .articles>div {
@@ -255,17 +266,26 @@ a:hover {
     }
 
     .articles>div {
-        min-width: 15rem;
-        max-width: 15rem;
+        /* min-width: 15rem;
+        max-width: 15rem; */
+        width: 90%;
+        min-width: 0;
+        max-width: 24rem;
     }
 
     .articles img {
-        width: 15rem;
-        height: 15rem;
+        /* width: 15rem;
+        height: 15rem; */
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
     }
 
     .articles p {
-        width: 15rem;
+        /* width: 15rem; */
+        width: 100%;
+        padding: 12px 0 20px;
     }
 }
 
@@ -299,13 +319,18 @@ h2 {
 }
 
 figcaption {
-    padding-bottom: 2rem;
-    width: 40rem;
+    /* padding-bottom: 2rem;
+    width: 40rem; */
+    font-size: 0.7rem;
+    line-height: 1.4;
+    opacity: 0.7;
+    padding-top: 0;
+    padding-bottom: 1rem;
 }
 
 .the-article p {
 
-    line-height: 1.8;
+    line-height: 1.5;
     text-align: left;
 
 }
@@ -314,7 +339,7 @@ figcaption {
     font-weight: 700;
 }
 
-@media (max-width: 50em) {
+/* @media (max-width: 50em) {
     .the-article img {
         height: 15rem;
         width: 15rem;
@@ -328,5 +353,55 @@ figcaption {
     h2 {
         font-size: 1rem;
         width: 15rem;
+    }
+} */
+
+@media (max-width: 50em) {
+
+    .the-article {
+        padding: 3rem 1.25rem;
+        align-items: flex-start;
+    }
+
+    .the-article h1,
+    .the-article h2,
+    .the-article figure,
+    .the-article p {
+        width: 90%;
+        max-width: 24rem;
+    }
+
+    .the-article h1 {
+        padding: 0;
+        margin-bottom: 0.5rem;
+    }
+
+    .the-article h2 {
+        width: 90%;
+        padding: 0;
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+    }
+
+    .the-article figure {
+        margin: 0;
+    }
+
+    .the-article img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        /* margin-bottom: 2rem; */
+    }
+
+    .the-article p {
+        margin-top: 2rem;
+        padding: 0;
+        line-height: 1.4;
+    }
+
+    .the-article h1:last-of-type {
+        margin-top: 2rem;
     }
 }

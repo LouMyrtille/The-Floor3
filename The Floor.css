@@ -2,15 +2,15 @@
 *::before,
 *::after {
     box-sizing: border-box;
-}
-
-* {
     margin: 0;
     padding: 0;
 }
 
 body {
     background-color: #F2EFE8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 /* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
@@ -39,7 +39,8 @@ li {
 .logo-floor {
     background-color: rgba(235, 223, 198, 0);
     max-height: 70px;
-    max-width: auto;
+    width: auto;
+    max-width: 100%;
 }
 
 .navbar {
@@ -72,29 +73,41 @@ li {
     cursor: pointer;
 }
 
-.hamburger {
-    display: block;
-}
-
+.hamburger,
 .hamburger-close {
-    display: none;
-}
-
-.hamburger.hidden {
-    display: none;
-}
-
-.hamburger-close.hidden {
     display: block;
+}
+
+.hamburger.hidden,
+.hamburger-close.hidden {
+    display: none;
 }
 
 @media (max-width: 50em) {
+    .primary-header {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        align-items: center;
+        background-color: rgba(235, 223, 198, 0.854);
+        border-bottom: 3px double black;
+        padding-right: 1rem;
+    }
+
+    .logo {
+        background-color: transparent;
+        border-bottom: none;
+        padding-right: 10px;
+    }
 
     .navbar {
+        position: static;
         display: flex;
-        justify-content: center;
+        justify-content: flex-end;
         align-items: center;
-        height: 40px;
+        height: auto;
+        background-color: transparent;
+        border-bottom: none;
     }
 
     .button-hamburger {
@@ -126,19 +139,17 @@ li {
         gap: 25px;
 
         position: absolute;
-        top: 40px;
+        top: 100%;
+        left: 0;
         right: 0;
-
         width: 100%;
 
         height: auto;
         padding: 2rem 0;
 
         background-color: rgba(235, 223, 198, 0.95);
-
         z-index: 5;
     }
-
 }
 
 /* FOOTER */
@@ -181,8 +192,8 @@ li {
 
 .main-page {
     background-color: #F2EFE8;
-    height: 100vh;
-    max-width: auto;
+    flex: 1;
+    width: 100%;
     padding: 10%;
 }
 
@@ -220,7 +231,7 @@ a:hover {
         padding: 10px;
     }
 
-    span {
+    .social-media span {
         font-size: 90%;
     }
 
@@ -374,6 +385,7 @@ figcaption {
     .the-article h1 {
         padding: 0;
         margin-bottom: 0.5rem;
+        font-size: 1.5rem;
     }
 
     .the-article h2 {

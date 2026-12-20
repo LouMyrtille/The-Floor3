@@ -390,8 +390,7 @@ figcaption {
     }
 
     .the-article h1 {
-        padding: 0;
-        margin-bottom: 0.5rem;
+        padding: 0.5rem;
         font-size: 1.5rem;
     }
 
@@ -415,7 +414,8 @@ figcaption {
     }
 
     .the-article p {
-        margin-top: 2rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
         padding: 0;
         line-height: 1.4;
     }
